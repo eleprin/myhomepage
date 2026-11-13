@@ -1,28 +1,30 @@
-@font-face {
-	font-family: 'JetBrainsMono';
-	src: url('../resources/fonts/JetBrainsMono/fonts/webfonts/JetBrainsMono-Regular.woff2' format('woff2');
-	font-weight: normal;
-	font-style: normal;
+body {
+	background-color: #1e1e2e
 }
-
-@font-face {
-	font-family: 'JetBrainsMono';
-	src: url('../resources/fonts/JetBrainsMono/fonts/webfonts/JetBrainsMono-Bold.woff2' format('woff2');
-	font-weight: bold;
-	font-style: normal;
-}
-
-@font-face {
-	font-family: 'JetBrainsMono';
-	src: url('../resources/fonts/JetBrainsMono/fonts/webfonts/JetBrainsMono-Italic.woff2' format('woff2');
-	font-weight: normal;
-	font-style: italic;
-}
-
-html {
-	font-size: 18px;
-	font-family: 'JetBrainsMono';
 p {
-	color : black;
-	
+    color: #cad3f5
 }
+header {
+    background-color: #181825
+}
+.dot {
+    height: 25px;
+    width: 25px;
+    background-color: #a6e3a1;
+    border-radius: 50%;
+    display: inline-block;
+}
+
+nav > ul li {
+    display: block;
+    padding: 14px 16px;
+    text-decoration: none;
+}
+
+nav > ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
